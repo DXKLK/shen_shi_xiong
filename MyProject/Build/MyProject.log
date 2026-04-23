@@ -1,0 +1,7 @@
+﻿  Generate moc_predefs.h
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\MSBuild\Microsoft\VC\v160\Microsoft.CppCommon.targets(241,5): warning MSB8064: 项“release\moc_predefs.h.cbt”的自定义生成成功，但指定的依赖项“c:\users\shenzhen\desktop\新建文件夹 (2)\myproject\release\moc_predefs.h.cbt”不存在。这可能会导致增量生成无法正常工作。
+   Qt/MSBuild: 3.4.1.0
+  Reading Qt configuration (C:/Qt/Qt5.12.9/5.12.9/msvc2017_64/bin/qmake)
+   Qt: 5.12.9
+  mainwindow.cpp
+  MyProject.vcxproj -> C:\Users\shenzhen\Desktop\新建文件夹 (2)\Target\MyProject.exe
